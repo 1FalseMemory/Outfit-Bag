@@ -1,4 +1,4 @@
--- Stash-Outfit 1.0.1 by 1FalseMemory: carry up to three outfits in a designer bag from your trunk and change into them anywhere.
+-- Outfit-Bag 1.0.1 by 1FalseMemory: carry up to three outfits in a designer bag from your trunk and change into them anywhere.
 -- Made for VISE 0.9.1 / 0.9.5, GTA VI 1.0.2.1. Story mode.
 --
 --   B             : at an open trunk: take the outfit bag out, or put it back
@@ -1190,4 +1190,4 @@ vise.on_unload(function(reason)
     end
 end)
 
-log("Stash-Outfit 1.0.1 loaded. " .. OPEN_KEY .. " opens the bag, " .. TRUNK_KEY .. " takes it out at an open trunk")
+log("Outfit-Bag 1.0.1 loaded. " .. OPEN_KEY .. " opens the bag, " .. TRUNK_KEY .. " takes it out at an open trunk")

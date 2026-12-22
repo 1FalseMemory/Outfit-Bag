@@ -1,7 +1,7 @@
 <p align="center">
-  <img src="docs/logo.jpg" width="100%" alt="Stash Outfit in gold letters on black quilted leather, with the four designer bags in front">
+  <img src="docs/logo.jpg" width="100%" alt="Outfit-Bag in gold letters on black quilted leather, with the four designer bags in front">
 </p>
-<h1 align="center">Stash-Outfit</h1>
+<h1 align="center">Outfit-Bag</h1>
 <p align="center"><strong>Pack three complete outfits, hair included, in a designer bag and change anywhere in Story Mode.</strong></p>
 <p align="center">1.0.1 · VISE 0.9.5 · by 1FalseMemory</p>
 <p align="center">
@@ -14,13 +14,13 @@
   <a href="#troubleshooting">Help</a>
 </p>
 
-https://github.com/user-attachments/assets/20534286-3267-4b9c-bd5e-3556ea4bb087
+https://github.com/user-attachments/assets/cbc0f1cd-adea-4f55-be28-e4ed7c30928a
 
 ![Jason with the red leather backpack and Lucia beside him on a bridge over the river](docs/screens/hero.jpg)
 
 The job went loud and every witness saw the black jacket. Your car is round the corner. Pop the trunk, sling the bag over your shoulder, and the person who walks out of the alley is dressed for the club.
 
-**Stash-Outfit** gives Jason and Lucia their own outfit bag. It waits in the trunk of your car, sits on your back when you take it out, and holds three complete outfits for each of them. Pack a look once, then put it back on in a street, on a rooftop or in the middle of nowhere. No wardrobe, no drive home.
+**Outfit-Bag** gives Jason and Lucia their own outfit bag. It waits in the trunk of your car, sits on your back when you take it out, and holds three complete outfits for each of them. Pack a look once, then put it back on in a street, on a rooftop or in the middle of nowhere. No wardrobe, no drive home.
 
 ## Features
 
@@ -74,7 +74,7 @@ You need **VISE 0.9.5 for Windows x64**, already working in your runner, and gam
 1. Close the game. Extract the entire ZIP.
 2. Run `Install.cmd` and choose your runner folder: the one with the runner's `.exe`, `plugins` and `scripts`. For LarpMoreBetter, that is its `bin` folder.
 3. If the installer asks for it, choose your GTA VI game folder as well.
-4. Start the game. `vise.log` in the runner folder should say `Stash-Outfit 1.0.1 loaded`.
+4. Start the game. `vise.log` in the runner folder should say `Outfit-Bag 1.0.1 loaded`.
 
 The installer works offline and needs no admin rights. It never changes a game file. If you have an older version of the script, it is kept as `outfit_bag.luau.old`.
 
@@ -227,4 +227,4 @@ Built on [VISE](https://github.com/letilav0/VISE) by letilav0, using its UI kit,
 
 ## License
 
-The original script, installer and bag designs are available under the [MIT License](LICENSE). The packed models use a material setup from the game. Grand Theft Auto VI and its assets belong to their owners. Stash-Outfit is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.
+The original script, installer and bag designs are available under the [MIT License](LICENSE). The packed models use a material setup from the game. Grand Theft Auto VI and its assets belong to their owners. Outfit-Bag is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.

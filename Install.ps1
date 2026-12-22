@@ -1,4 +1,4 @@
-# Stash-Outfit installer: copies the mod into a VISE runner folder and, if needed, links the game folder for vise-textures.
+# Outfit-Bag installer: copies the mod into a VISE runner folder and, if needed, links the game folder for vise-textures.
 # Works offline, needs no admin rights and changes no game file. Also: Install.ps1 -Runner <folder> -Game <folder>
 param([string]$Runner, [string]$Game)
 $ErrorActionPreference = 'Stop'
@@ -48,4 +48,4 @@ if ($makeLink) {
     New-Item -ItemType Junction -Path $link -Target (Resolve-Path -LiteralPath $Game).Path | Out-Null
     Write-Host "Linked $link to your game folder. To undo, delete only the link, not the files in it."
 }
-Write-Host "`nStash-Outfit 1.0.1 is installed. Start the game, open a car's trunk and press B." -ForegroundColor Green
+Write-Host "`nOutfit-Bag 1.0.1 is installed. Start the game, open a car's trunk and press B." -ForegroundColor Green
