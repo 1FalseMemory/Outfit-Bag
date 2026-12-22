@@ -14,7 +14,7 @@
   <a href="#troubleshooting">Help</a>
 </p>
 
-https://github.com/user-attachments/assets/f80febde-4c92-47aa-bb6c-6ac3f7bbf140
+https://github.com/user-attachments/assets/ccb1c36f-035f-45a5-a301-feb64532e2d6
 
 ![Jason with the red leather backpack and Lucia beside him on a bridge over the river](docs/screens/hero.jpg)
 
