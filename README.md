@@ -168,6 +168,12 @@ A leather backpack with buckled straps, and a long travel holdall worn low acros
 
 The bags are fitted to each character's body and follow the spine as they move. They don't bend like cloth, so a strap can still clip slightly through bulky jackets or hoods, or when the arms are crossed or the body leans far forward.
 
+The bags stay put, whatever the moves. We asked Jason to check:
+
+https://github.com/user-attachments/assets/1b3610b3-542a-4e66-81d4-dbba7ad6b8ee
+
+*That brown weekender isn't out yet. More bags are coming in a later update.*
+
 ### Bag on bikes
 
 The bag comes off when you get into a vehicle and returns when you get out. Press **4** in the panel to keep it on while you ride a motorbike, bicycle or quad. This is off by default.
