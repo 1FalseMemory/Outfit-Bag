@@ -43,6 +43,10 @@ The job went loud and every witness saw the black jacket. Your car is round the 
 > [!TIP]
 > **Every outfit is packed together with the hair you had at that moment.** Press **3** in the F2 panel to get it back whenever you put that outfit on.
 
+![Lucia in three packed outfits, each with its own hairstyle: pink with a headband, long braids, and blonde and pink waves](docs/screens/hair.jpg)
+
+*Three outfits, three hairstyles, one bag.*
+
 Give each outfit its own hair: one cut for the club, another for the robbery. Pack them once, and the whole look changes with a single press of Enter.
 
 | Setting (key 3) | What happens when you change |
