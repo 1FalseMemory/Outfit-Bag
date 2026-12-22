@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/icon.png" width="128" alt="Pink quilted designer backpack">
+  <img src="docs/logo.jpg" width="100%" alt="Stash Outfit in gold letters on black quilted leather, with the four designer bags in front">
 </p>
 <h1 align="center">Stash-Outfit</h1>
 <p align="center"><strong>Pack three complete outfits, hair included, in a designer bag and change anywhere in Story Mode.</strong></p>
