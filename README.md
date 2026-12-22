@@ -119,7 +119,7 @@ Press **B** at an open trunk again to put it back. While the bag is in the trunk
 
 Dress your character the way you want, hair included. Then go indoors, press **F2**, choose an empty place and press **Enter**.
 
-![Lucia's outfit bag with Clubbing, Bandit and Casual packed](docs/screens/panel.jpg)
+![Lucia's outfit bag with Clubbing, Bandit and Casual packed, set to bring back the packed hair](docs/screens/panel.jpg)
 
 - **Name it** with **Left / Right**: Casual, Smart, Work, Suit, Night Out, Clubbing, Beach, Gym, Heist, Robbery, Bandit, Stealth, Disguise, Biker, Winter, Lucky or Spare.
 - **Replace it** with what you're wearing now: press **Space** twice.
