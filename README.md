@@ -36,10 +36,6 @@ The job went loud and every witness saw the black jacket. Your car is round the 
 | **[Bag on bikes](#bag-on-bikes)** | Optional: keep it on while you ride. |
 | **Everything is saved** | Outfits, names, bag, color and settings are still there next time you play. |
 
-![Lucia changing into her Clubbing, Bandit and Casual outfits on a helipad](docs/screens/change.jpg)
-
-*Three packed outfits, one bag, no wardrobe.*
-
 ## Save your hair with the outfit
 
 > [!TIP]
