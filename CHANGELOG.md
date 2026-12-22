@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.0.0 · The Big Bag Update
+
+- New: 28 original bags, 16 for Lucia and 12 for Jason. Six of the game's own backpacks can be worn too.
+- New: the new bags are sold only in ten clothing stores, marked on the map. The four bags from 1.0.1 stay free.
+- New: wear bags on the back, in front, on one shoulder or in the hand, depending on the bag.
+- New: 12 keychains, up to three on a bag. They swing when you move.
+- New: a close-up camera while you choose a bag.
+- New: press 7 in the F2 panel to take the bag from any car, even with the trunk shut.
+- Fixed: the option at the trunk shows from further away.
+- Changed: the hair setting in the panel now reads SAVED or NOT SAVED.
+- Easier to install: `Install.cmd` finds your launcher and game by itself and tidies files that were copied to a wrong folder.
+- Experimental: an installer for Windows runners on Linux (`Install.sh`). Not tested in the game yet.
+
 ## 1.0.1
 
 - Fixed: the bag can now be taken from cars with the trunk in front.
