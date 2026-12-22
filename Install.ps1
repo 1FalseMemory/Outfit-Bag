@@ -48,4 +48,4 @@ if ($makeLink) {
     New-Item -ItemType Junction -Path $link -Target (Resolve-Path -LiteralPath $Game).Path | Out-Null
     Write-Host "Linked $link to your game folder. To undo, delete only the link, not the files in it."
 }
-Write-Host "`nStash-Outfit 1.0.0 is installed. Start the game, open a car's trunk and press B." -ForegroundColor Green
+Write-Host "`nStash-Outfit 1.0.1 is installed. Start the game, open a car's trunk and press B." -ForegroundColor Green

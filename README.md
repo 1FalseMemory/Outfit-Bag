@@ -3,7 +3,7 @@
 </p>
 <h1 align="center">Stash-Outfit</h1>
 <p align="center"><strong>Pack three complete outfits, hair included, in a designer bag and change anywhere in Story Mode.</strong></p>
-<p align="center">1.0.0 · First Release · VISE 0.9.5 · by 1FalseMemory</p>
+<p align="center">1.0.1 · VISE 0.9.5 · by 1FalseMemory</p>
 <p align="center">
   <a href="#installation">Installation</a> ·
   <a href="#features">Features</a> ·
@@ -13,6 +13,8 @@
   <a href="#controls">Controls</a> ·
   <a href="#troubleshooting">Help</a>
 </p>
+
+https://github.com/user-attachments/assets/f80febde-4c92-47aa-bb6c-6ac3f7bbf140
 
 ![Jason with the red leather backpack and Lucia beside him on a bridge over the river](docs/screens/hero.jpg)
 
@@ -72,7 +74,7 @@ You need **VISE 0.9.5 for Windows x64**, already working in your runner, and gam
 1. Close the game. Extract the entire ZIP.
 2. Run `Install.cmd` and choose your runner folder: the one with the runner's `.exe`, `plugins` and `scripts`. For LarpMoreBetter, that is its `bin` folder.
 3. If the installer asks for it, choose your GTA VI game folder as well.
-4. Start the game. `vise.log` in the runner folder should say `Stash-Outfit 1.0.0 loaded`.
+4. Start the game. `vise.log` in the runner folder should say `Stash-Outfit 1.0.1 loaded`.
 
 The installer works offline and needs no admin rights. It never changes a game file. If you have an older version of the script, it is kept as `outfit_bag.luau.old`.
 
@@ -105,7 +107,7 @@ Tested on one PC with frame generation on. If it works on your runner, open an i
 
 ### 1 · Take the bag
 
-Drive to a quiet spot, get out and open the trunk. Stand still right behind the car and **Take outfit bag** appears. It has its own button, separate from the game's trunk storage.
+Drive to a quiet spot, get out and open the trunk. Stand still right at the trunk and **Take outfit bag** appears. It has its own button, separate from the game's trunk storage. Cars with the trunk in front work too.
 
 ![The Take outfit bag prompt at an open trunk](docs/screens/trunk.jpg)
 
@@ -199,7 +201,7 @@ You need a keyboard: F2, B, 3, 4 and Delete have no controller buttons yet.
 
 - **The bag is completely black?** The texture plugin can't find your game. Look in `vise.log` for `[vise-textures] game folder was not found`, then run the installer again.
 - **You carry a plain backpack?** The new models only load when the game starts. Restart it once.
-- **No option at the trunk?** The trunk has to be open. Stand close behind it, within about a metre of the bumper, and wait a second, or drive the car briefly and try again.
+- **No option at the trunk?** The trunk has to be open. Stand close to it, within about a metre of the bumper, and wait a second, or drive the car briefly and try again.
 - **Your hair didn't change with the outfit?** Press **3** in the panel until it says *The hair you packed it with*, then put the outfit on again.
 - **An outfit says "Not loaded yet"?** The game hasn't loaded those clothes. Visit a wardrobe, then try again.
 - **"Go indoors to pack an outfit"?** Packing works inside buildings. Changing works anywhere.

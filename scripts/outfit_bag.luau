@@ -1,4 +1,4 @@
--- Stash-Outfit 1.0.0 by 1FalseMemory: carry up to three outfits in a designer bag from your trunk and change into them anywhere.
+-- Stash-Outfit 1.0.1 by 1FalseMemory: carry up to three outfits in a designer bag from your trunk and change into them anywhere.
 -- Made for VISE 0.9.1 / 0.9.5, GTA VI 1.0.2.1. Story mode.
 --
 --   B             : at an open trunk: take the outfit bag out, or put it back
@@ -472,15 +472,16 @@ end
 
 -- ---- The trunk ----
 local TRUNK = 5 -- its door number
-local REACH, BESIDE = 1.15, 1.0 -- metres behind the car's rear end, and to either side of its middle, that you may stand
--- How far behind its middle a car ends: its rearmost part (lights, bumper, plate). Read once for each model.
-local rears = {}
-local function rear_of(car, cx, cy, fx, fy)
+local REACH, BESIDE = 1.15, 1.0 -- metres past the car's end, and to either side of its middle, that you may stand
+-- How far from its middle a car ends, behind and in front: its outermost parts (lights, bumper, plate). Read once for
+-- each model.
+local sizes = {}
+local function ends_of(car, cx, cy, fx, fy)
     local model = call("ENTITY::GET_ENTITY_MODEL", "h->u64", car)
-    if model ~= nil and rears[model] then
-        return rears[model]
+    if model ~= nil and sizes[model] then
+        return sizes[model]
     end
-    local far, missing = 0.0, 0
+    local far, nose, missing = 0.0, 0.0, 0
     for i = 0, 399 do
         local x, y, z
         pcall(function()
@@ -497,15 +498,23 @@ local function rear_of(car, cx, cy, fx, fy)
             if back < 8.0 then
                 far = math.max(far, back)
             end
+            if back > -8.0 then
+                nose = math.max(nose, -back)
+            end
         end
     end
-    local rear = far >= 1.2 and far or 2.3 -- no answer: an ordinary car
-    log(string.format("trunk: this car ends %.2f m behind its middle%s", rear, far >= 1.2 and "" or " (a guess)"))
+    local size = { back = far >= 1.2 and far or 2.3, front = nose >= 1.2 and nose or 2.3 } -- no answer: an ordinary car
+    log(string.format("trunk: this car ends %.2f m behind its middle and %.2f m in front%s", size.back, size.front, far >= 1.2 and nose >= 1.2 and "" or " (a guess)"))
     if model ~= nil then
-        rears[model] = rear
+        sizes[model] = size
     end
-    return rear
+    return size
 end
+-- Some cars have the trunk in front, with the engine behind you. It has the same door number there (a bonnet has
+-- another), but the game doesn't say at which end it is. So: the end you stand at when it opens is the trunk's, for
+-- every car of that model. Until one was seen opening, an open trunk counts from both ends.
+local trunk_end = {} -- [model] = "back" / "front"
+local shut_at = { car = nil, side = nil, at = -1e9 } -- the last time you stood at a shut one
 local function at_trunk(car)
     if not handle(car) or call("ENTITY::DOES_ENTITY_EXIST", "h->b", car) ~= true then
         return false
@@ -526,11 +535,13 @@ local function at_trunk(car)
     end
     fx, fy = fx / flat, fy / flat
     local back, side = -(dx * fx + dy * fy), math.abs(dx * fy - dy * fx)
+    local place = back > 0 and "back" or "front"
+    back = math.abs(back)
     if back < 0.6 or side > BESIDE then
         return false
     end
-    local rear = rear_of(car, cx, cy, fx, fy)
-    if back < rear - 0.7 or back > rear + REACH then
+    local rim = ends_of(car, cx, cy, fx, fy)[place]
+    if back < rim - 0.7 or back > rim + REACH then
         return false
     end
     local open, why = call("VEHICLE::GET_VEHICLE_DOOR_ANGLE_RATIO", "h,i32->f32", car, TRUNK)
@@ -539,7 +550,22 @@ local function at_trunk(car)
         trunk.said[text] = true
         log("trunk: " .. text .. (type(open) == "number" and string.format(" (%.2f)", open) or ""))
     end
-    return type(open) ~= "number" or open > 0.15 -- no answer: standing there is enough
+    if type(open) ~= "number" then
+        return place == "back" -- no answer: standing behind it is enough
+    end
+    local model = call("ENTITY::GET_ENTITY_MODEL", "h->u64", car)
+    if open <= 0.15 then
+        shut_at.car, shut_at.side, shut_at.at = car, place, clock
+        return false
+    end
+    if model == nil then
+        return true
+    end
+    if shut_at.car == car and shut_at.side == place and clock - shut_at.at < 1.0 and trunk_end[model] ~= place then
+        trunk_end[model] = place
+        log("trunk: this car has it at the " .. place)
+    end
+    return trunk_end[model] == nil or trunk_end[model] == place
 end
 -- The car next to you, for when you haven't driven since the game started. GET_CLOSEST_VEHICLE crashed inside the game
 -- while a save was loading, and the loading hung. So: only in play (tick sees to that), on foot, nearly still, twice a
@@ -1164,4 +1190,4 @@ vise.on_unload(function(reason)
     end
 end)
 
-log("Stash-Outfit 1.0.0 loaded. " .. OPEN_KEY .. " opens the bag, " .. TRUNK_KEY .. " takes it out at an open trunk")
+log("Stash-Outfit 1.0.1 loaded. " .. OPEN_KEY .. " opens the bag, " .. TRUNK_KEY .. " takes it out at an open trunk")

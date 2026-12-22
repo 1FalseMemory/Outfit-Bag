@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- Fixed: the bag can now be taken from cars with the trunk in front.
+
 ## 1.0.0 · First Release
 
 - Carry three outfits each for Jason and Lucia, and change anywhere.
