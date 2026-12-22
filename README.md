@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/logo.jpg" width="100%" alt="Outfit-Bag in gold letters on black quilted leather, with the four designer bags in front">
+  <img src="docs/logo.jpg" width="100%" alt="Outfit-Bag in gold letters over a Vice City sunset, with the four designer bags on a wet street">
 </p>
 <h1 align="center">Outfit-Bag</h1>
 <p align="center"><strong>Pack three complete outfits, hair included, in a designer bag and change anywhere in Story Mode.</strong></p>
